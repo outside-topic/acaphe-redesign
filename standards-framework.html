@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ACAPHE Quality Assurance & Accreditation Framework ensures institutions meet structured standards in governance, curriculum integrity, assessment reliability, and ethical practice.">
+  <title>Standards & Framework | ACAPHE</title>
+  <link rel="icon" type="image/png" href="assets/img/logo-seal-192.png">
+  <link rel="preload" href="assets/fonts/space-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+
+<!-- ===================== TOP BAR ===================== -->
+<div class="topbar d-none d-lg-block">
+  <div class="container d-flex justify-content-between align-items-center">
+    <a href="mailto:info@acaphe.us"><i class="bi bi-envelope-fill"></i> info@acaphe.us</a>
+    <nav aria-label="Secondary navigation" class="topbar-links">
+      <a href="institutions.html">Institution Provider</a>
+      <a href="standards-framework.html" aria-current="page">Standards &amp; Frameworks</a>
+      <a href="recognition-verification.html">Recognition &amp; Verification</a>
+    </nav>
+  </div>
+</div>
+
+<!-- ===================== HEADER / NAVIGATION ===================== -->
+<header class="site-header" id="top">
+  <nav class="navbar navbar-expand-xl" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" aria-label="ACAPHE — American Council for Accreditation of Professional and Higher Education, home">
+        <img class="brand-seal" src="assets/img/logo-seal-192.png" alt="" width="52" height="52">
+        <span class="brand-text">
+          <span class="brand-name">ACAPHE</span>
+          <span class="brand-tag">American Council for Accreditation of Professional &amp; Higher Education</span>
+        </span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="d-none d-sm-inline">Menu</span><i class="bi bi-list fs-4"></i>
+      </button>
+
+      <div class="offcanvas offcanvas-end navbar-nav-menu" tabindex="-1" id="navMenu" aria-labelledby="navMenuLabel">
+        <div class="offcanvas-header">
+          <div class="offcanvas-title d-flex align-items-center gap-2" id="navMenuLabel">
+            <img src="assets/img/logo-seal-192.png" width="40" height="40" alt=""> ACAPHE
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav ms-auto align-items-xl-center">
+            <li class="nav-item"><a class="nav-link" data-nav="home" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" data-nav="membership" href="membership.html">Membership</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" data-nav="accreditation" data-active="true" href="accreditation.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Accreditation <i class="bi bi-chevron-down"></i></a>
+              <ul class="dropdown-menu acp-menu">
+                <li><a class="dropdown-item" href="accreditation.html"><i class="bi bi-patch-check-fill"></i> Details</a></li>
+                <li><a class="dropdown-item" href="accreditation-process.html"><i class="bi bi-diagram-3-fill"></i> Process</a></li>
+                <li><a class="dropdown-item" href="standards-framework.html" aria-current="page"><i class="bi bi-grid-3x3-gap-fill"></i> Standards &amp; Frameworks</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" data-nav="institutions" href="institutions.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Institutions <i class="bi bi-chevron-down"></i></a>
+              <ul class="dropdown-menu acp-menu">
+                <li><a class="dropdown-item" href="institutions.html"><i class="bi bi-bank"></i> Institutions &amp; Providers</a></li>
+                <li><a class="dropdown-item" href="affiliation-process.html"><i class="bi bi-link-45deg"></i> Affiliation Process</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" data-nav="resources" href="resources.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Resources <i class="bi bi-chevron-down"></i></a>
+              <ul class="dropdown-menu acp-menu">
+                <li><a class="dropdown-item" href="resources.html"><i class="bi bi-collection-fill"></i> Resources</a></li>
+                <li><a class="dropdown-item" href="recognition-verification.html"><i class="bi bi-shield-check"></i> Recognition &amp; Verification</a></li>
+                <li><a class="dropdown-item" href="policies.html"><i class="bi bi-file-earmark-text-fill"></i> Policies &amp; Compliance</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" data-nav="contact" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="menu-footer d-xl-none">
+            <a class="btn btn-acp-coral btn-lg" data-nav="apply" href="apply.html">Apply Now <i class="bi bi-arrow-right"></i></a>
+            <a class="menu-contact" href="mailto:info@acaphe.us"><i class="bi bi-envelope"></i> info@acaphe.us</a>
+          </div>
+        </div>
+      </div>
+
+      <a class="btn btn-acp-coral navbar-cta d-none d-xl-inline-flex" data-nav="apply" href="apply.html">Apply Now <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ===================== PAGE HERO ===================== -->
+<section class="page-hero ph-navy-blue on-dark">
+  <span class="ph-shape ph-ring" style="width:460px;height:460px;top:-200px;right:-140px;border-color:#6938EF" aria-hidden="true"></span>
+  <span class="ph-shape ph-fill" style="width:70px;height:70px;background:#16C7B7;top:28%;right:34%" aria-hidden="true"></span>
+  <span class="ph-shape ph-fill" style="width:34px;height:34px;background:#FF5B5B;bottom:7%;left:4%" aria-hidden="true"></span>
+  <i class="bi bi-grid-3x3-gap-fill hero-glyph" aria-hidden="true"></i>
+  <div class="ph-grid" aria-hidden="true"></div>
+  <div class="container position-relative" style="z-index:2">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <nav class="breadcrumb-nav" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="bi bi-chevron-right"></i><span class="current">Standards &amp; Framework</span></nav>
+        <h1 class="reveal">Standards &amp; <span class="serif" style="color:#16C7B7">Framework</span></h1>
+        <p class="lead reveal reveal-delay-1">ACAPHE Quality Assurance &amp; Accreditation Framework</p>
+        <div class="anchor-chips reveal reveal-delay-2">
+          <a href="#overview"><i class="bi bi-info-circle"></i>Framework Overview</a>
+          <a href="#scope"><i class="bi bi-diagram-3"></i>Scope</a>
+          <a href="#core-standards"><i class="bi bi-grid-3x3-gap-fill"></i>Core Standards</a>
+          <a href="#levels"><i class="bi bi-bar-chart-line-fill"></i>Levels</a>
+          <a href="#process"><i class="bi bi-diagram-3-fill"></i>Process</a>
+          <a href="#validity"><i class="bi bi-arrow-repeat"></i>Validity</a>
+          <a href="#compliance"><i class="bi bi-shield-check"></i>Compliance</a>
+          <a href="#usage"><i class="bi bi-file-earmark-text"></i>Usage Guidelines</a>
+          <a href="#principles"><i class="bi bi-award"></i>Principles</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="hero-card hero-card-navy reveal reveal-scale" style="background:linear-gradient(145deg,#6938EF,#3155D9)">
+          <div class="deco-numeral" style="-webkit-text-stroke-color:rgba(255,255,255,.5);font-size:clamp(5rem,9vw,7rem)">8</div>
+          <h3 style="font-size:1.6rem">Core Accreditation Standards</h3>
+          <p>ACAPHE accreditation is based on 8 Core Standards.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FRAMEWORK OVERVIEW ===================== -->
+<section class="section" id="overview">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Framework Overview</span>
+      <h2>ACAPHE Quality Assurance &amp; <span class="serif serif-violet">Accreditation Framework</span></h2>
+      <p class="lead">ACAPHE Quality Assurance &amp; Accreditation Framework ensures institutions meet structured standards in governance, curriculum integrity, assessment reliability, and ethical practice—supporting quality, transparency, and continuous improvement in professional and higher education</p>
+      <p>The ACAPHE Quality Assurance &amp; Accreditation Framework establishes structured standards and evaluation criteria for institutions, training providers, and professional bodies seeking independent accreditation recognition.</p>
+    </div>
+    <div class="row g-4 pillars-row">
+      <div class="col-md-6 col-lg-3"><div class="pillar pillar-blue reveal" style="min-height:260px;padding:1.75rem;border-radius:24px"><span class="pillar-icon" style="position:static;width:56px;height:56px;font-size:1.4rem;margin-bottom:1rem"><i class="bi bi-patch-check-fill"></i></span><div class="pillar-body" style="max-width:100%"><h3 style="font-size:1.2rem">Quality Assurance &amp; Accountability</h3><p class="mb-0">Promote quality assurance and accountability across all educational programs</p></div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="pillar pillar-turq reveal reveal-delay-1" style="min-height:260px;padding:1.75rem;border-radius:24px"><span class="pillar-icon" style="position:static;width:56px;height:56px;font-size:1.4rem;margin-bottom:1rem"><i class="bi bi-eye-fill"></i></span><div class="pillar-body" style="max-width:100%"><h3 style="font-size:1.2rem">Transparency</h3><p class="mb-0">Ensure transparency in academic and professional delivery</p></div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="pillar pillar-coral reveal reveal-delay-2" style="min-height:260px;padding:1.75rem;clip-path:none;border-radius:24px"><span class="pillar-icon" style="position:static;width:56px;height:56px;font-size:1.4rem;margin-bottom:1rem"><i class="bi bi-bullseye"></i></span><div class="pillar-body" style="max-width:100%;margin:0"><h3 style="font-size:1.2rem">Outcome-Based Education</h3><p class="mb-0">Support outcome-based education and competency development</p></div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="pillar reveal reveal-delay-3" style="min-height:260px;padding:1.75rem;border-radius:24px;background:#151B3D"><span class="pillar-icon" style="position:static;width:56px;height:56px;font-size:1.4rem;margin-bottom:1rem"><i class="bi bi-arrow-repeat"></i></span><div class="pillar-body" style="max-width:100%"><h3 style="font-size:1.2rem">Continuous Improvement</h3><p class="mb-0">Encourage continuous improvement and governance integrity</p></div></div></div>
+    </div>
+    <div class="row mt-4">
+      <div class="col-lg-8 offset-lg-2"><div class="callout reveal"><p>ACAPHE accreditation confirms alignment with defined quality standards at the time of assessment.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SCOPE ===================== -->
+<section class="section bg-cream pt-0" id="scope">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5">
+        <div class="reveal reveal-left">
+          <span class="eyebrow eyebrow-turq">Scope</span>
+          <h2 class="mt-4">Scope of <span class="serif serif-turq">Accreditation</span></h2>
+          <p class="lead">ACAPHE accreditation may apply to the following categories:</p>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="steps steps-3">
+          <div class="step reveal"><span class="icon-tile icon-tile-sm mb-2"><i class="bi bi-bank"></i></span><h5>Institutional Accreditation</h5><p>Whole organization evaluation.</p></div>
+          <div class="step reveal reveal-delay-1"><span class="icon-tile icon-tile-sm mb-2 icon-tile-blue"><i class="bi bi-mortarboard-fill"></i></span><h5>Program Accreditation</h5><p>Specific academic or professional programs.</p></div>
+          <div class="step reveal reveal-delay-2"><span class="icon-tile icon-tile-sm mb-2 icon-tile-turq"><i class="bi bi-award-fill"></i></span><h5>Professional Certification Schemes</h5><p>Competency-based professional certification systems.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 8 CORE STANDARDS ===================== -->
+<section class="section bg-navy on-dark" id="core-standards">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow eyebrow-light">Core Standards</span>
+      <h2>8 Core Accreditation <span class="serif" style="color:#16C7B7">Standards</span></h2>
+      <p class="lead">ACAPHE accreditation is based on 8 Core Standards.</p>
+    </div>
+    <div class="row g-4 standards-grid">
+      <div class="col-md-6 col-lg-3"><article class="std reveal"><span class="std-num">01</span><h4>Governance &amp; Leadership</h4><div class="std-aim">To ensure institutions operate under effective leadership and structured governance</div><ul><li>Legal registration and institutional status</li><li>Organizational structure and oversight</li><li>Strategic planning and leadership accountability</li><li>Policy documentation and compliance mechanisms</li></ul></article></div>
+      <div class="col-md-6 col-lg-3"><article class="std reveal reveal-delay-1"><span class="std-num">02</span><h4>Quality Assurance &amp; Management Systems</h4><div class="std-aim">To confirm structured quality management processes are in place</div><ul><li>Internal quality assurance policies</li><li>Monitoring and review mechanisms</li><li>Continuous improvement processes</li><li>Risk management practices</li></ul></article></div>
+      <div class="col-md-6 col-lg-3"><article class="std reveal reveal-delay-2"><span class="std-num">03</span><h4>Academic &amp; Program Design</h4><div class="std-aim">To ensure curriculum integrity and relevance</div><ul><li>Clearly defined learning outcomes</li><li>Curriculum structure and coherence</li><li>Industry and professional alignment</li><li>Periodic curriculum review</li></ul></article></div>
+      <div class="col-md-6 col-lg-3"><article class="std reveal reveal-delay-3"><span class="std-num">04</span><h4>Learning Outcomes &amp; Competency Framework</h4><div class="std-aim">To confirm measurable and outcome-driven learning</div><ul><li>Knowledge, skills, and competency mapping</li><li>Outcome-based design</li><li>Assessment-to-outcome alignment</li><li>Professional relevance</li></ul></article></div>
+      <div class="col-md-6 col-lg-3"><article class="std reveal"><span class="std-num">05</span><h4>Assessment &amp; Evaluation Integrity</h4><div class="std-aim">To ensure fair, valid, and reliable assessment systems</div><ul><li>Transparent grading criteria</li><li>Multiple assessment methods</li><li>Assessment moderation processes</li><li>Appeals and re-evaluation mechanisms</li></ul></article></div>
+      <div class="col-md-6 col-lg-3"><article class="std reveal reveal-delay-1"><span class="std-num">06</span><h4>Faculty &amp; Assessor Competence</h4><div class="std-aim">To ensure qualified instructional delivery</div><ul><li>Faculty qualifications and experience</li><li>Professional expertise</li><li>Continuous professional development</li><li>Instructor performance evaluation</li></ul></article></div>
+      <div class="col-md-6 col-lg-3"><article class="std reveal reveal-delay-2"><span class="std-num">07</span><h4>Learner Support &amp; Administration</h4><div class="std-aim">To protect learner interests and support progression</div><ul><li>Admission transparency</li><li>Student support services</li><li>Complaints and grievance procedures</li><li>Certification issuance integrity</li></ul></article></div>
+      <div class="col-md-6 col-lg-3"><article class="std reveal reveal-delay-3"><span class="std-num">08</span><h4>Ethics, Transparency &amp; Compliance</h4><div class="std-aim">To safeguard institutional integrity</div><ul><li>Ethical code implementation</li><li>Conflict of interest management</li><li>Transparency in representation</li><li>Data protection and confidentiality</li></ul></article></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LEVELS ===================== -->
+<section class="section" id="levels">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <div class="qa-sticky reveal reveal-left">
+          <span class="eyebrow">Accreditation Levels</span>
+          <h2 class="mt-4">Levels of <span class="serif serif-violet">Accreditation</span></h2>
+          <p class="lead">ACAPHE accreditation may be granted at different levels.</p>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="level level-a reveal"><div class="level-badge"><small>Level</small>A</div><div><h4>Full Accreditation</h4><p>Institution meets all core standards.</p></div></div>
+        <div class="level level-b reveal reveal-delay-1"><div class="level-badge"><small>Level</small>B</div><div><h4>Conditional Accreditation</h4><p>Minor corrective actions required within a defined timeframe.</p></div></div>
+        <div class="level level-c reveal reveal-delay-2"><div class="level-badge"><small>Level</small>C</div><div><h4>Deferred Decision</h4><p>Additional evidence required before approval.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESS ===================== -->
+<section class="section bg-cream pt-0" id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow eyebrow-coral">Process</span>
+      <h2>Accreditation <span class="serif serif-coral">Process</span></h2>
+    </div>
+    <div class="steps steps-8">
+      <div class="step reveal"><span class="step-num">1</span><h5>Application Submission</h5></div>
+      <div class="step reveal reveal-delay-1"><span class="step-num">2</span><h5>Eligibility Screening</h5></div>
+      <div class="step reveal reveal-delay-2"><span class="step-num">3</span><h5>Documentation Review</h5></div>
+      <div class="step reveal reveal-delay-3"><span class="step-num">4</span><h5>Independent Evaluation</h5></div>
+      <div class="step reveal"><span class="step-num">5</span><h5>Site Visit / Virtual Audit (if required)</h5></div>
+      <div class="step reveal reveal-delay-1"><span class="step-num">6</span><h5>Accreditation Committee Decision</h5></div>
+      <div class="step reveal reveal-delay-2"><span class="step-num">7</span><h5>Issuance of Accreditation Certificate</h5></div>
+      <div class="step reveal reveal-delay-3"><span class="step-num">8</span><h5>Public Listing in Registry</h5></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== VALIDITY ===================== -->
+<section class="section pt-0" id="validity">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5">
+        <div class="reveal reveal-left">
+          <span class="eyebrow eyebrow-turq">Validity</span>
+          <h2 class="mt-4">Accreditation <span class="serif serif-turq">Validity</span></h2>
+          <p class="lead">Accreditation is typically granted for:</p>
+          <div class="deco-numeral mt-3" style="-webkit-text-stroke-color:rgba(22,199,183,.6)">1–3</div>
+          <p class="fw-bold mt-2 mb-0">Years</p>
+          <p class="mb-0">Depending on scope and type of accreditation</p>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="row g-4">
+          <div class="col-md-6"><div class="panel panel-white reveal" style="padding:1.75rem"><span class="panel-icon" style="width:52px;height:52px;font-size:1.3rem"><i class="bi bi-clipboard2-check-fill"></i></span><h3 style="font-size:1.2rem">Monitoring &amp; Reporting</h3><p class="mb-0">Subject to periodic monitoring and reporting requirements</p></div></div>
+          <div class="col-md-6"><div class="panel panel-turq reveal reveal-delay-1" style="padding:1.75rem"><span class="panel-icon" style="width:52px;height:52px;font-size:1.3rem"><i class="bi bi-arrow-repeat"></i></span><h3 style="font-size:1.2rem">Renewable</h3><p class="mb-0">Renewable upon successful reassessment</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COMPLIANCE ===================== -->
+<section class="section bg-navy on-dark pt-0" id="compliance">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <div class="reveal reveal-left">
+          <span class="eyebrow eyebrow-light">Compliance</span>
+          <h2 class="mt-4">Monitoring &amp; Continuous <span class="serif" style="color:#16C7B7">Compliance</span></h2>
+          <p class="lead">Accredited institutions must maintain continuous compliance with ACAPHE standards throughout their accreditation period.</p>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <ul class="check-list check-list-light check-list-lg reveal reveal-right">
+          <li><i class="bi bi-check-circle-fill"></i>Submit periodic compliance updates</li>
+          <li><i class="bi bi-check-circle-fill"></i>Notify ACAPHE of significant structural changes</li>
+          <li><i class="bi bi-check-circle-fill"></i>Maintain adherence to standards</li>
+          <li><i class="bi bi-check-circle-fill"></i>Participate in renewal review before expiry</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== USAGE & PRINCIPLES ===================== -->
+<section class="section pt-0">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="panel panel-white reveal reveal-left" style="height:100%" id="usage">
+          <span class="eyebrow eyebrow-coral">Usage Guidelines</span>
+          <h3 class="mt-3">Use of Accreditation Status</h3>
+          <p>Accredited institutions:</p>
+          <ul class="check-list check-list-violet check-list-lg">
+            <li><i class="bi bi-check-circle-fill"></i>May reference "ACAPHE Accredited" status</li>
+            <li><i class="bi bi-check-circle-fill"></i>Must comply with branding and representation guidelines</li>
+            <li><i class="bi bi-check-circle-fill"></i>Must not imply governmental or statutory authority</li>
+          </ul>
+          <div class="callout callout-coral mb-0"><p><i class="bi bi-exclamation-triangle-fill me-2"></i>Misuse may result in suspension or withdrawal.</p></div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="panel panel-violet reveal reveal-right" style="height:100%" id="principles">
+          <span class="eyebrow eyebrow-light">Core Principles</span>
+          <h3 class="mt-3">Principles Underpinning the Framework</h3>
+          <p>The ACAPHE Accreditation Framework is based on:</p>
+          <div class="chips-row">
+            <span class="tag" style="background:rgba(255,255,255,.16);color:#FFF7EB;border-color:transparent"><i class="bi bi-check-circle-fill"></i>Independence &amp; Impartiality</span>
+            <span class="tag" style="background:rgba(255,255,255,.16);color:#FFF7EB;border-color:transparent"><i class="bi bi-check-circle-fill"></i>Evidence-Based Evaluation</span>
+            <span class="tag" style="background:rgba(255,255,255,.16);color:#FFF7EB;border-color:transparent"><i class="bi bi-check-circle-fill"></i>Transparency &amp; Fairness</span>
+            <span class="tag" style="background:rgba(255,255,255,.16);color:#FFF7EB;border-color:transparent"><i class="bi bi-check-circle-fill"></i>Continuous Improvement</span>
+            <span class="tag" style="background:rgba(255,255,255,.16);color:#FFF7EB;border-color:transparent"><i class="bi bi-check-circle-fill"></i>Professional Integrity</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA ===================== -->
+<section class="section-sm">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <h2>Ready to Begin Your <span class="serif">Accreditation Journey?</span></h2>
+          <p class="lead mb-0">Apply now to begin the accreditation process and demonstrate your commitment to quality education.</p>
+        </div>
+        <div class="col-lg-5">
+          <div class="d-flex gap-3 flex-wrap justify-content-lg-end">
+            <a class="btn btn-acp-white btn-lg" href="apply.html">Apply for Accreditation <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer on-dark">
+  <div class="container position-relative" style="z-index:1">
+    <div class="row g-4 g-lg-5">
+      <!-- Organization -->
+      <div class="col-lg-4 col-md-6">
+        <a href="index.html" class="footer-brand-tile" aria-label="ACAPHE home">
+          <img src="assets/img/logo-full.png" alt="ACAPHE — American Council for Accreditation of Professional & Higher Education" width="1080" height="412" loading="lazy">
+        </a>
+        <p class="footer-desc">The American Council for Accreditation of Professional and Higher Education (ACAPHE) registered in California, USA is a global leader in ensuring educational quality and institutional integrity.</p>
+        <ul class="footer-contact mt-4">
+          <li>
+            <span class="icon-tile"><i class="bi bi-envelope-fill"></i></span>
+            <div><strong>Email Us</strong><span><a href="mailto:info@acaphe.us">info@acaphe.us</a></span></div>
+          </li>
+          <li>
+            <span class="icon-tile"><i class="bi bi-clock-fill"></i></span>
+            <div><strong>Working Hours</strong><span>Mon - Fri: 9:00 AM - 5:00 PM (EST)</span></div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-6 col-lg-2 col-md-3">
+        <h5 class="footer-title">Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="resources.html"><i class="bi bi-chevron-right"></i>Resources</a></li>
+          <li><a href="about.html"><i class="bi bi-chevron-right"></i>About Us</a></li>
+          <li><a href="membership.html"><i class="bi bi-chevron-right"></i>Membership</a></li>
+          <li><a href="institutions.html"><i class="bi bi-chevron-right"></i>Institution Provider</a></li>
+          <li><a href="contact.html"><i class="bi bi-chevron-right"></i>Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Important Links -->
+      <div class="col-6 col-lg-3 col-md-3">
+        <h5 class="footer-title">Important Links</h5>
+        <ul class="footer-links">
+          <li><a href="institutions.html"><i class="bi bi-chevron-right"></i>Institution Provider</a></li>
+          <li><a href="standards-framework.html"><i class="bi bi-chevron-right"></i>Standards &amp; Framework</a></li>
+          <li><a href="recognition-verification.html"><i class="bi bi-chevron-right"></i>Recognition &amp; Verification</a></li>
+          <li><a href="accreditation.html"><i class="bi bi-chevron-right"></i>Accreditation</a></li>
+          <li><a href="accreditation-process.html"><i class="bi bi-chevron-right"></i>Accreditation Process</a></li>
+          <li><a href="apply.html"><i class="bi bi-chevron-right"></i>Application for Accreditation &amp; Affiliation</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-lg-3 col-md-6 footer-newsletter">
+        <h5 class="footer-title">Newsletter</h5>
+        <p>Stay updated with the latest in educational standards and global accreditation news.</p>
+        <form class="newsletter-form" action="https://acaphe.us/subscribe_store" method="post" novalidate>
+          <input type="hidden" name="_token" value="">
+          <label class="visually-hidden" for="newsletter-email">Email Address</label>
+          <input type="email" name="email" id="newsletter-email" placeholder="Email Address" required autocomplete="email">
+          <button class="btn btn-acp-turq" type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Legal -->
+    <div class="footer-bottom">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <span>© 2026 ACAPHE. All Rights Reserved.</span>
+        <nav class="footer-legal" aria-label="Legal">
+          <a href="policies.html"><i class="bi bi-shield-check"></i>Compliance and Policies</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="refund-policy.html">Refund Policy</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

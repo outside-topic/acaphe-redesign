@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Application for Accreditation & Affiliation with the American Council for Accreditation of Professional and Higher Education (ACAPHE).">
+  <title>Application for Accreditation & Affiliation | ACAPHE</title>
+  <link rel="icon" type="image/png" href="assets/img/logo-seal-192.png">
+  <link rel="preload" href="assets/fonts/space-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+
+<!-- ===================== TOP BAR ===================== -->
+<div class="topbar d-none d-lg-block">
+  <div class="container d-flex justify-content-between align-items-center">
+    <a href="mailto:info@acaphe.us"><i class="bi bi-envelope-fill"></i> info@acaphe.us</a>
+    <nav aria-label="Secondary navigation" class="topbar-links">
+      <a href="institutions.html">Institution Provider</a>
+      <a href="standards-framework.html">Standards &amp; Frameworks</a>
+      <a href="recognition-verification.html">Recognition &amp; Verification</a>
+    </nav>
+  </div>
+</div>
+
+<!-- ===================== HEADER / NAVIGATION ===================== -->
+<header class="site-header" id="top">
+  <nav class="navbar navbar-expand-xl" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" aria-label="ACAPHE — American Council for Accreditation of Professional and Higher Education, home">
+        <img class="brand-seal" src="assets/img/logo-seal-192.png" alt="" width="52" height="52">
+        <span class="brand-text">
+          <span class="brand-name">ACAPHE</span>
+          <span class="brand-tag">American Council for Accreditation of Professional &amp; Higher Education</span>
+        </span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="d-none d-sm-inline">Menu</span><i class="bi bi-list fs-4"></i>
+      </button>
+
+      <div class="offcanvas offcanvas-end navbar-nav-menu" tabindex="-1" id="navMenu" aria-labelledby="navMenuLabel">
+        <div class="offcanvas-header">
+          <div class="offcanvas-title d-flex align-items-center gap-2" id="navMenuLabel">
+            <img src="assets/img/logo-seal-192.png" width="40" height="40" alt=""> ACAPHE
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav ms-auto align-items-xl-center">
+            <li class="nav-item"><a class="nav-link" data-nav="home" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" data-nav="membership" href="membership.html">Membership</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" data-nav="accreditation" href="accreditation.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Accreditation <i class="bi bi-chevron-down"></i></a>
+              <ul class="dropdown-menu acp-menu">
+                <li><a class="dropdown-item" href="accreditation.html"><i class="bi bi-patch-check-fill"></i> Details</a></li>
+                <li><a class="dropdown-item" href="accreditation-process.html"><i class="bi bi-diagram-3-fill"></i> Process</a></li>
+                <li><a class="dropdown-item" href="standards-framework.html"><i class="bi bi-grid-3x3-gap-fill"></i> Standards &amp; Frameworks</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" data-nav="institutions" href="institutions.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Institutions <i class="bi bi-chevron-down"></i></a>
+              <ul class="dropdown-menu acp-menu">
+                <li><a class="dropdown-item" href="institutions.html"><i class="bi bi-bank"></i> Institutions &amp; Providers</a></li>
+                <li><a class="dropdown-item" href="affiliation-process.html"><i class="bi bi-link-45deg"></i> Affiliation Process</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" data-nav="resources" href="resources.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Resources <i class="bi bi-chevron-down"></i></a>
+              <ul class="dropdown-menu acp-menu">
+                <li><a class="dropdown-item" href="resources.html"><i class="bi bi-collection-fill"></i> Resources</a></li>
+                <li><a class="dropdown-item" href="recognition-verification.html"><i class="bi bi-shield-check"></i> Recognition &amp; Verification</a></li>
+                <li><a class="dropdown-item" href="policies.html"><i class="bi bi-file-earmark-text-fill"></i> Policies &amp; Compliance</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" data-nav="contact" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="menu-footer d-xl-none">
+            <a class="btn btn-acp-coral btn-lg" data-nav="apply" data-active="true" href="apply.html" aria-current="page">Apply Now <i class="bi bi-arrow-right"></i></a>
+            <a class="menu-contact" href="mailto:info@acaphe.us"><i class="bi bi-envelope"></i> info@acaphe.us</a>
+          </div>
+        </div>
+      </div>
+
+      <a class="btn btn-acp-coral navbar-cta d-none d-xl-inline-flex" data-nav="apply" href="apply.html" aria-current="page">Apply Now <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ===================== PAGE HERO ===================== -->
+<section class="page-hero ph-violet on-dark">
+  <span class="ph-shape ph-ring" style="width:440px;height:440px;top:-180px;right:-150px" aria-hidden="true"></span>
+  <span class="ph-shape ph-fill" style="width:60px;height:60px;background:#FF8A24;border-radius:16px;transform:rotate(18deg);bottom:-24px;left:2%" aria-hidden="true"></span>
+  <span class="ph-shape ph-fill" style="width:30px;height:30px;background:#16C7B7;top:22%;right:30%" aria-hidden="true"></span>
+  <div class="ph-grid" aria-hidden="true"></div>
+  <div class="container position-relative" style="z-index:2">
+    <div class="row g-5">
+      <div class="col-lg-8">
+        <nav class="breadcrumb-nav" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="bi bi-chevron-right"></i><span class="current">Application</span></nav>
+        <h1 class="reveal">Application for Accreditation &amp; <span class="serif" style="color:#16C7B7">Affiliation</span></h1>
+        <p class="lead reveal reveal-delay-1">ACAPHE applies a transparent and structured process for membership and accreditation applications.</p>
+        <div class="anchor-chips reveal reveal-delay-2">
+          <a href="#application-form"><i class="bi bi-patch-check-fill"></i>Accreditation &amp; Affiliation Application</a>
+          <a href="#membership"><i class="bi bi-people-fill"></i>Membership Application</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== APPLICATION FORM ===================== -->
+<section class="section" id="application-form">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <div class="qa-sticky reveal reveal-left">
+          <span class="eyebrow eyebrow-violet">Apply Now</span>
+          <h2 class="mt-4">Application for Accreditation &amp; <span class="serif serif-violet">Affiliation</span></h2>
+          <p class="lead">The American Council for Accreditation of Professional and Higher Education (ACAPHE) follows a structured and transparent accreditation process designed to ensure fairness, consistency, and credibility.</p>
+          <a class="link-arrow mt-2" href="accreditation-process.html">View the step-by-step application guide <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="form-block reveal reveal-right">
+          <form class="needs-validation" action="https://acaphe.us/accreditation_store" method="post" novalidate>
+            <input type="hidden" name="_token" value="">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="full_name">Full Name</label>
+                <div class="input-group-icon"><i class="bi bi-person-fill"></i><input type="text" class="form-control" id="full_name" name="full_name" placeholder="Enter your full name" autocomplete="name" required></div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="email">Email Address</label>
+                <div class="input-group-icon"><i class="bi bi-envelope-fill"></i><input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" autocomplete="email" required></div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="phone">WhatsApp/Phone</label>
+                <div class="input-group-icon"><i class="bi bi-whatsapp"></i><input type="tel" class="form-control" id="phone" name="phone" placeholder="Include country code" autocomplete="tel" required></div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="institution_name">Institution/Company Name</label>
+                <div class="input-group-icon"><i class="bi bi-buildings"></i><input type="text" class="form-control" id="institution_name" name="institution_name" placeholder="Enter organization name" autocomplete="organization" required></div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="designation">Designation</label>
+                <div class="input-group-icon"><i class="bi bi-person-badge"></i><input type="text" class="form-control" id="designation" name="designation" placeholder="Your current role" autocomplete="organization-title" required></div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="country">Country</label>
+                <select class="form-select" id="country" name="country" required>
+                  <option value="" selected disabled>Select your country</option>
+                  <option>United States</option>
+                  <option>United Kingdom</option>
+                  <option>United Arab Emirates</option>
+                  <option>Canada</option>
+                  <option>Australia</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="category">Application Category</label>
+                <select class="form-select" id="category" name="category" required>
+                  <option value="" selected disabled>Select category</option>
+                  <option>Institutional Accreditation</option>
+                  <option>Academic Program Review</option>
+                  <option>Professional Training Provider</option>
+                  <option>Institutional Affiliation</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-acp-primary btn-lg" type="submit">Submit Application <i class="bi bi-send-fill"></i></button>
+                <p class="form-note">By submitting this form, you agree to our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MEMBERSHIP FORM ===================== -->
+<section class="section bg-navy on-dark" id="membership">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <div class="qa-sticky reveal reveal-left">
+          <span class="eyebrow eyebrow-light">Membership</span>
+          <h2 class="mt-4">Become a <span class="serif" style="color:#16C7B7">Member</span></h2>
+          <p class="lead">Join a growing community of institutions committed to educational quality and integrity.</p>
+          <a class="link-arrow mt-2" href="membership.html">About ACAPHE Membership <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="form-block form-block-navy reveal reveal-right">
+          <h2 class="form-title" style="color:#FFF7EB">Apply for Membership</h2>
+          <p class="form-subtitle">Completion of the membership or accreditation application form.</p>
+          <form class="needs-validation" action="https://acaphe.us/accreditation_store" method="post" novalidate>
+            <input type="hidden" name="_token" value="">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="m_full_name">Full Name</label>
+                <input type="text" class="form-control" id="m_full_name" name="full_name" placeholder="Enter your full name" autocomplete="name" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="m_email">Email Address</label>
+                <input type="email" class="form-control" id="m_email" name="email" placeholder="Enter your email" autocomplete="email" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="m_phone">WhatsApp/Phone</label>
+                <input type="tel" class="form-control" id="m_phone" name="phone" placeholder="Include country code" autocomplete="tel" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="m_institution_name">Institution/Company Name</label>
+                <input type="text" class="form-control" id="m_institution_name" name="institution_name" placeholder="Enter organization name" autocomplete="organization" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="m_designation">Designation</label>
+                <input type="text" class="form-control" id="m_designation" name="designation" placeholder="Your current role" autocomplete="organization-title" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="m_country">Country</label>
+                <select class="form-select" id="m_country" name="country" required>
+                  <option value="" selected disabled>Select your country</option>
+                  <option>United States</option>
+                  <option>United Kingdom</option>
+                  <option>United Arab Emirates</option>
+                  <option>Canada</option>
+                  <option>Australia</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <input type="hidden" name="category" value="Institutional Affiliation">
+                <button class="btn btn-acp-turq btn-lg" type="submit">Submit Application <i class="bi bi-send-fill"></i></button>
+                <p class="form-note">By submitting this form, you agree to our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HELP ===================== -->
+<section class="section-sm">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <h2>Get In <span class="serif">Touch</span></h2>
+          <p class="lead mb-0">We are here to support your journey towards educational excellence.</p>
+        </div>
+        <div class="col-lg-4">
+          <div class="d-flex gap-3 flex-wrap justify-content-lg-end">
+            <a class="btn btn-acp-white btn-lg" href="contact.html">Contact Us <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer on-dark">
+  <div class="container position-relative" style="z-index:1">
+    <div class="row g-4 g-lg-5">
+      <!-- Organization -->
+      <div class="col-lg-4 col-md-6">
+        <a href="index.html" class="footer-brand-tile" aria-label="ACAPHE home">
+          <img src="assets/img/logo-full.png" alt="ACAPHE — American Council for Accreditation of Professional & Higher Education" width="1080" height="412" loading="lazy">
+        </a>
+        <p class="footer-desc">The American Council for Accreditation of Professional and Higher Education (ACAPHE) registered in California, USA is a global leader in ensuring educational quality and institutional integrity.</p>
+        <ul class="footer-contact mt-4">
+          <li>
+            <span class="icon-tile"><i class="bi bi-envelope-fill"></i></span>
+            <div><strong>Email Us</strong><span><a href="mailto:info@acaphe.us">info@acaphe.us</a></span></div>
+          </li>
+          <li>
+            <span class="icon-tile"><i class="bi bi-clock-fill"></i></span>
+            <div><strong>Working Hours</strong><span>Mon - Fri: 9:00 AM - 5:00 PM (EST)</span></div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-6 col-lg-2 col-md-3">
+        <h5 class="footer-title">Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="resources.html"><i class="bi bi-chevron-right"></i>Resources</a></li>
+          <li><a href="about.html"><i class="bi bi-chevron-right"></i>About Us</a></li>
+          <li><a href="membership.html"><i class="bi bi-chevron-right"></i>Membership</a></li>
+          <li><a href="institutions.html"><i class="bi bi-chevron-right"></i>Institution Provider</a></li>
+          <li><a href="contact.html"><i class="bi bi-chevron-right"></i>Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Important Links -->
+      <div class="col-6 col-lg-3 col-md-3">
+        <h5 class="footer-title">Important Links</h5>
+        <ul class="footer-links">
+          <li><a href="institutions.html"><i class="bi bi-chevron-right"></i>Institution Provider</a></li>
+          <li><a href="standards-framework.html"><i class="bi bi-chevron-right"></i>Standards &amp; Framework</a></li>
+          <li><a href="recognition-verification.html"><i class="bi bi-chevron-right"></i>Recognition &amp; Verification</a></li>
+          <li><a href="accreditation.html"><i class="bi bi-chevron-right"></i>Accreditation</a></li>
+          <li><a href="accreditation-process.html"><i class="bi bi-chevron-right"></i>Accreditation Process</a></li>
+          <li><a href="apply.html"><i class="bi bi-chevron-right"></i>Application for Accreditation &amp; Affiliation</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-lg-3 col-md-6 footer-newsletter">
+        <h5 class="footer-title">Newsletter</h5>
+        <p>Stay updated with the latest in educational standards and global accreditation news.</p>
+        <form class="newsletter-form" action="https://acaphe.us/subscribe_store" method="post" novalidate>
+          <input type="hidden" name="_token" value="">
+          <label class="visually-hidden" for="newsletter-email">Email Address</label>
+          <input type="email" name="email" id="newsletter-email" placeholder="Email Address" required autocomplete="email">
+          <button class="btn btn-acp-turq" type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Legal -->
+    <div class="footer-bottom">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <span>© 2026 ACAPHE. All Rights Reserved.</span>
+        <nav class="footer-legal" aria-label="Legal">
+          <a href="policies.html"><i class="bi bi-shield-check"></i>Compliance and Policies</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="refund-policy.html">Refund Policy</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
